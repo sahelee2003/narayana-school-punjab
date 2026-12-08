@@ -114,7 +114,7 @@ src="https://www.facebook.com/tr?id=1470786941054379&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 </head>
 
-<body class="font-sans antialiased bg-white text-gray-800 overflow-x-hidden">
+<body class="font-sans antialiased bg-white text-gray-800 overflow-x-clip">
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXNJ7P6H" height="0" width="0"
             style="display: none; visibility: hidden"></iframe></noscript>
@@ -729,62 +729,122 @@ src="https://www.facebook.com/tr?id=1470786941054379&ev=PageView&noscript=1"
     </div>
 </section>
 
-<section class="py-12 md:py-16 bg-white">
-    <div class="container mx-auto px-4 md:px-6">
-        <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-800 mb-8 text-center"
-            data-aos="fade-up">
-            We focus on the overall growth and development of every child.
-        </h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"
-            data-aos="fade-up" data-aos-delay="100">
-            <div class="overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
-                <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
-                    <source src="assets/dummy-vdo.mp4" type="video/mp4" />
-                </video>
+<section id="growth-reels-section" class="py-12 md:py-16 bg-white overflow-x-clip relative">
+    <div id="growth-reels-container" class="container mx-auto px-4 md:px-6 relative">
+        <div id="growth-reels-header-spacer" class="hidden md:hidden" aria-hidden="true"></div>
+        <div id="growth-reels-sticky-header"
+            class="sticky top-[60px] z-30 bg-white/95 backdrop-blur-sm -mx-4 px-4 pt-3 pb-4 mb-6 text-center md:static md:z-auto md:bg-transparent md:backdrop-blur-none md:mx-0 md:px-0 md:pt-0 md:pb-0 md:mb-8">
+            <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-800 mb-2 md:mb-0"
+                data-aos="fade-up">
+                We focus on the overall growth and development of every child.
+            </h2>
+            <p class="text-gray-500 text-md md:hidden">
+                Explore campus life, student experiences, and holistic learning moments at Narayana.
+            </p>
+            <div class="mt-3.5 flex justify-center md:hidden">
+                <button type="button"
+                    onclick="setDownloadBrochure(3, 'YES')"
+                    class="open-modal-btn inline-flex items-center justify-center gap-2 bg-brandBlue hover:bg-brandBlueDark text-white font-semibold text-sm px-5 py-2.5 rounded-lg shadow-md active:scale-95 transition">
+                    <i class="fas fa-download text-xs"></i>
+                    <span>Download Brochure</span>
+                </button>
             </div>
-            <div class="overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
-                <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
-                    <source src="assets/dummy-vdo.mp4" type="video/mp4" />
-                </video>
+        </div>
+
+        <div id="growth-reels-grid" class="px-[10px] md:px-0 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+            <!-- Reel 1 -->
+            <div class="growth-reel-card sticky top-[var(--growth-reels-cards-top,244px)] md:static md:top-auto z-[11] md:z-auto bg-white py-2.5 md:py-0"
+                data-aos="fade-up" data-aos-delay="50">
+                <div class="max-w-[185px] md:max-w-none mx-auto w-full overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
+                    <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
+                        <source src="assets/dummy-vdo.mp4" type="video/mp4" />
+                    </video>
+                </div>
             </div>
-            <div class="overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
-                <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
-                    <source src="assets/dummy-vdo.mp4" type="video/mp4" />
-                </video>
+            <!-- Reel 2 -->
+            <div class="growth-reel-card sticky top-[var(--growth-reels-cards-top,244px)] md:static md:top-auto z-[12] md:z-auto bg-white py-2.5 md:py-0"
+                data-aos="fade-up" data-aos-delay="100">
+                <div class="max-w-[185px] md:max-w-none mx-auto w-full overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
+                    <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
+                        <source src="assets/dummy-vdo.mp4" type="video/mp4" />
+                    </video>
+                </div>
             </div>
-            <div class="overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
-                <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
-                    <source src="assets/dummy-vdo.mp4" type="video/mp4" />
-                </video>
+            <!-- Reel 3 -->
+            <div class="growth-reel-card sticky top-[var(--growth-reels-cards-top,244px)] md:static md:top-auto z-[13] md:z-auto bg-white py-2.5 md:py-0"
+                data-aos="fade-up" data-aos-delay="150">
+                <div class="max-w-[185px] md:max-w-none mx-auto w-full overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
+                    <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
+                        <source src="assets/dummy-vdo.mp4" type="video/mp4" />
+                    </video>
+                </div>
             </div>
-            <div class="overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
-                <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
-                    <source src="assets/dummy-vdo.mp4" type="video/mp4" />
-                </video>
+            <!-- Reel 4 -->
+            <div class="growth-reel-card sticky top-[var(--growth-reels-cards-top,244px)] md:static md:top-auto z-[14] md:z-auto bg-white py-2.5 md:py-0"
+                data-aos="fade-up" data-aos-delay="200">
+                <div class="max-w-[185px] md:max-w-none mx-auto w-full overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
+                    <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
+                        <source src="assets/dummy-vdo.mp4" type="video/mp4" />
+                    </video>
+                </div>
             </div>
-            <div class="overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
-                <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
-                    <source src="assets/dummy-vdo.mp4" type="video/mp4" />
-                </video>
+            <!-- Reel 5 -->
+            <div class="growth-reel-card sticky top-[var(--growth-reels-cards-top,244px)] md:static md:top-auto z-[15] md:z-auto bg-white py-2.5 md:py-0"
+                data-aos="fade-up" data-aos-delay="50">
+                <div class="max-w-[185px] md:max-w-none mx-auto w-full overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
+                    <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
+                        <source src="assets/dummy-vdo.mp4" type="video/mp4" />
+                    </video>
+                </div>
             </div>
-            <div class="overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
-                <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
-                    <source src="assets/dummy-vdo.mp4" type="video/mp4" />
-                </video>
+            <!-- Reel 6 -->
+            <div class="growth-reel-card sticky top-[var(--growth-reels-cards-top,244px)] md:static md:top-auto z-[16] md:z-auto bg-white py-2.5 md:py-0"
+                data-aos="fade-up" data-aos-delay="100">
+                <div class="max-w-[185px] md:max-w-none mx-auto w-full overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
+                    <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
+                        <source src="assets/dummy-vdo.mp4" type="video/mp4" />
+                    </video>
+                </div>
             </div>
-            <div class="overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
-                <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
-                    <source src="assets/dummy-vdo.mp4" type="video/mp4" />
-                </video>
+            <!-- Reel 7 -->
+            <div class="growth-reel-card sticky top-[var(--growth-reels-cards-top,244px)] md:static md:top-auto z-[17] md:z-auto bg-white py-2.5 md:py-0"
+                data-aos="fade-up" data-aos-delay="150">
+                <div class="max-w-[185px] md:max-w-none mx-auto w-full overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
+                    <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
+                        <source src="assets/dummy-vdo.mp4" type="video/mp4" />
+                    </video>
+                </div>
             </div>
-            <div class="overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
-                <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
-                    <source src="assets/dummy-vdo.mp4" type="video/mp4" />
-                </video>
+            <!-- Reel 8 (last card stays in normal flow and scrolls away with header) -->
+            <div class="growth-reel-card growth-reel-last-card relative md:static z-[18] md:z-auto bg-white py-2.5 md:py-0"
+                data-aos="fade-up" data-aos-delay="200">
+                <div class="max-w-[185px] md:max-w-none mx-auto w-full overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
+                    <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
+                        <source src="assets/dummy-vdo.mp4" type="video/mp4" />
+                    </video>
+                </div>
             </div>
         </div>
     </div>
 </section>
+
+<!-- Mobile Section-Scoped Sticky Controls for Reels Section (Book Campus Tour + Next Section Down Arrow) -->
+<div id="growth-reels-floating-actions"
+    class="md:hidden fixed inset-0 pointer-events-none z-[997] opacity-0 invisible transition-all duration-200"
+    aria-hidden="true">
+    <button type="button"
+        onclick="setFeeStructure(3, 'NO')"
+        style="writing-mode: vertical-rl;"
+        class="open-modal-btn pointer-events-auto fixed left-0 top-[54%] -translate-y-1/2 rotate-180 bg-brandBlue hover:bg-brandBlueDark text-white font-medium text-sm tracking-wide px-2 py-3.5 rounded-l-lg shadow-lg border border-l-0 border-white/20 active:scale-95 transition">
+        Book Campus Tour
+    </button>
+
+    <button type="button" id="growth-reels-next-btn"
+        aria-label="Scroll to next section"
+        class="pointer-events-auto fixed right-3 bottom-[138px] w-11 h-11 rounded-full bg-brandOrange hover:bg-brandOrangeDark text-white shadow-[0_4px_16px_rgba(0,0,0,0.22)] border-2 border-white flex items-center justify-center active:scale-95 transition">
+        <i class="fas fa-arrow-down text-base"></i>
+    </button>
+</div>
 
  <section id="student-activities" class="scroll-mt-20 py-16 md:py-20 bg-gray-50 overflow-hidden">
         <div class="container mx-auto px-4">
@@ -905,138 +965,273 @@ src="https://www.facebook.com/tr?id=1470786941054379&ev=PageView&noscript=1"
     </section>
 
 
-      <section class="py-12 md:py-16 bg-white border-t border-gray-100 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 md:px-6">
-            <div class="md:text-center text-left mb-10" data-aos="fade-up">
+      <section id="right-school-section" class="py-12 md:py-16 bg-white border-t border-gray-100 overflow-x-clip relative">
+        <div id="right-school-container" class="container mx-auto px-4 relative">
+            <div id="right-school-header-spacer" class="hidden md:hidden" aria-hidden="true"></div>
+            <div id="right-school-sticky-header"
+                class="sticky top-[60px] z-30 bg-white/95 backdrop-blur-sm -mx-4 px-4 pt-3 pb-4 mb-6 md:static md:z-auto md:bg-transparent md:backdrop-blur-none md:mx-0 md:px-0 md:pt-0 md:pb-0 md:mb-10 md:text-center text-left">
                 <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">
                     Is Narayana the Right School for Your Child?
                 </h2>
                 <p class="text-gray-500 text-md">
                     Every child is guided based on their learning needs
                 </p>
+                <div class="mt-3.5 md:hidden">
+                    <button type="button"
+                        onclick="setDownloadBrochure(3, 'YES')"
+                        class="open-modal-btn inline-flex items-center justify-center gap-2 bg-brandBlue hover:bg-brandBlueDark text-white font-semibold text-sm px-5 py-2.5 rounded-lg shadow-md active:scale-95 transition">
+                        <i class="fas fa-download text-xs"></i>
+                        <span>Download Brochure</span>
+                    </button>
+                </div>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="flex items-start gap-4 p-2" data-aos="fade-up" data-aos-delay="100">
-                    <div class="flex-shrink-0 mt-1">
-                        <i class="fas fa-check-circle text-brandGreen text-2xl md:text-3xl"></i>
-                    </div>
+            <div id="right-school-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="right-school-card sticky top-[var(--right-school-cards-top,244px)] md:static md:top-auto z-[11] md:z-auto bg-white rounded-2xl border border-gray-200/80 p-6 shadow-sm hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
+                    data-aos="fade-up" data-aos-delay="100">
                     <div>
-                        <h3 class="font-bold text-brandBlue text-md md:text-base leading-tight mb-2">
-                            Parents seeking strong academics
-                        </h3>
-                        <p class="text-gray-500 text-md md:text-base">
-                            Structured learning with proven results
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <i class="fas fa-quote-right text-slate-300 text-lg"></i>
+                        </div>
+                        <p class="text-slate-600 text-[15px] italic leading-relaxed mb-5">
+                            "Narayana's daily Micro-Schedule has brought remarkable discipline to my son's study routine without any extra tuition burden."
                         </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-[#0c2340] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
+                            G
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-[#0c2340] text-[15px] leading-tight">Gurpreet Singh</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">Ludhiana (Dugri) &bull; Parent of Class 7 Student</p>
+                        </div>
                     </div>
                 </div>
-                <div class="flex items-start gap-4 p-2" data-aos="fade-up" data-aos-delay="200">
-                    <div class="flex-shrink-0 mt-1">
-                        <i class="fas fa-check-circle text-brandGreen text-2xl md:text-3xl"></i>
-                    </div>
+
+                <!-- Card 2 -->
+                <div class="right-school-card sticky top-[var(--right-school-cards-top,244px)] md:static md:top-auto z-[12] md:z-auto bg-white rounded-2xl border border-gray-200/80 p-6 shadow-sm hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
+                    data-aos="fade-up" data-aos-delay="200">
                     <div>
-                        <h3 class="font-bold text-brandBlue text-md md:text-base leading-tight mb-2">
-                            Students Preparing For Competitive Exams
-                        </h3>
-                        <p class="text-gray-500 text-md md:text-base">
-                            Foundation for IIT, NEET, and Olympiads
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <i class="fas fa-quote-right text-slate-300 text-lg"></i>
+                        </div>
+                        <p class="text-slate-600 text-[15px] italic leading-relaxed mb-5">
+                            "The teachers give personal attention to every child. Regular Adoption Calling updates keep us completely informed about progress."
                         </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-[#0c2340] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
+                            D
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-[#0c2340] text-[15px] leading-tight">Dr. Meenakshi Sharma</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">Amritsar (Alpha City) &bull; Parent of Class 9 Student</p>
+                        </div>
                     </div>
                 </div>
-                <div class="flex items-start gap-4 p-2" data-aos="fade-up" data-aos-delay="300">
-                    <div class="flex-shrink-0 mt-1">
-                        <i class="fas fa-check-circle text-brandGreen text-2xl md:text-3xl"></i>
-                    </div>
+
+                <!-- Card 3 -->
+                <div class="right-school-card sticky top-[var(--right-school-cards-top,244px)] md:static md:top-auto z-[13] md:z-auto bg-white rounded-2xl border border-gray-200/80 p-6 shadow-sm hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
+                    data-aos="fade-up" data-aos-delay="300">
                     <div>
-                        <h3 class="font-bold text-brandBlue text-md md:text-base leading-tight mb-2">
-                            Family looking for disciplined Learning
-                        </h3>
-                        <p class="text-gray-500 text-md md:text-base">
-                            Character building alongside academics
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <i class="fas fa-quote-right text-slate-300 text-lg"></i>
+                        </div>
+                        <p class="text-slate-600 text-[15px] italic leading-relaxed mb-5">
+                            "The warmth, hygiene, and safety standards at Narayana Mohali made my daughter's transition into Nursery joyful from day one."
                         </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-[#0c2340] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
+                            H
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-[#0c2340] text-[15px] leading-tight">Harpreet Kaur</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">Mohali (Sector 119) &bull; Parent of eKidz Student</p>
+                        </div>
                     </div>
                 </div>
-                <div class="flex items-start gap-4 p-2" data-aos="fade-up" data-aos-delay="400">
-                    <div class="flex-shrink-0 mt-1">
-                        <i class="fas fa-check-circle text-brandGreen text-2xl md:text-3xl"></i>
-                    </div>
+
+                <!-- Card 4 -->
+                <div class="right-school-card sticky top-[var(--right-school-cards-top,244px)] md:static md:top-auto z-[14] md:z-auto bg-white rounded-2xl border border-gray-200/80 p-6 shadow-sm hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
+                    data-aos="fade-up" data-aos-delay="100">
                     <div>
-                        <h3 class="font-bold text-brandBlue text-md md:text-base leading-tight mb-2">
-                            Parents who value long-term outcomes
-                        </h3>
-                        <p class="text-gray-500 text-md md:text-base">
-                            Investment is your child's future
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <i class="fas fa-quote-right text-slate-300 text-lg"></i>
+                        </div>
+                        <p class="text-slate-600 text-[15px] italic leading-relaxed mb-5">
+                            "Having integrated JEE preparation alongside CBSE boards under one roof saves hours of travel and keeps our child stress-free."
                         </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-[#0c2340] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
+                            R
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-[#0c2340] text-[15px] leading-tight">Rajesh Bansal</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">Bathinda &bull; Parent of Class 11 Student</p>
+                        </div>
                     </div>
                 </div>
-                <div class="flex items-start gap-4 p-2" data-aos="fade-up" data-aos-delay="100">
-                    <div class="flex-shrink-0 mt-1">
-                        <i class="fas fa-check-circle text-brandGreen text-2xl md:text-3xl"></i>
-                    </div>
+
+                <!-- Card 5 -->
+                <div class="right-school-card sticky top-[var(--right-school-cards-top,244px)] md:static md:top-auto z-[15] md:z-auto bg-white rounded-2xl border border-gray-200/80 p-6 shadow-sm hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
+                    data-aos="fade-up" data-aos-delay="200">
                     <div>
-                        <h3 class="font-bold text-brandBlue text-md md:text-base leading-tight mb-2">
-                            Parents seeking strong academics
-                        </h3>
-                        <p class="text-gray-500 text-md md:text-base">
-                            Structured learning with proven results
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <i class="fas fa-quote-right text-slate-300 text-lg"></i>
+                        </div>
+                        <p class="text-slate-600 text-[15px] italic leading-relaxed mb-5">
+                            "Beyond academics, my child has gained tremendous confidence through public speaking, sports, and activity-based workshops."
                         </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-[#0c2340] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
+                            S
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-[#0c2340] text-[15px] leading-tight">Simranjit Gill</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">Patiala &bull; Parent of Class 5 Student</p>
+                        </div>
                     </div>
                 </div>
-                <div class="flex items-start gap-4 p-2" data-aos="fade-up" data-aos-delay="200">
-                    <div class="flex-shrink-0 mt-1">
-                        <i class="fas fa-check-circle text-brandGreen text-2xl md:text-3xl"></i>
-                    </div>
+
+                <!-- Card 6 -->
+                <div class="right-school-card sticky top-[var(--right-school-cards-top,244px)] md:static md:top-auto z-[16] md:z-auto bg-white rounded-2xl border border-gray-200/80 p-6 shadow-sm hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
+                    data-aos="fade-up" data-aos-delay="300">
                     <div>
-                        <h3 class="font-bold text-brandBlue text-md md:text-base leading-tight mb-2">
-                            Students Preparing For Competitive Exams
-                        </h3>
-                        <p class="text-gray-500 text-md md:text-base">
-                            Foundation for IIT, NEET, and Olympiads
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <i class="fas fa-quote-right text-slate-300 text-lg"></i>
+                        </div>
+                        <p class="text-slate-600 text-[15px] italic leading-relaxed mb-5">
+                            "The supportive and encouraging atmosphere at Narayana has allowed my child to thrive. We appreciate the dedicated staff."
                         </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-[#0c2340] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
+                            R
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-[#0c2340] text-[15px] leading-tight">Radhey Shyam Shaw</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">Narayana Parent &bull; Parent of Class 8 Student</p>
+                        </div>
                     </div>
                 </div>
-                <div class="flex items-start gap-4 p-2" data-aos="fade-up" data-aos-delay="300">
-                    <div class="flex-shrink-0 mt-1">
-                        <i class="fas fa-check-circle text-brandGreen text-2xl md:text-3xl"></i>
-                    </div>
+
+                <!-- Card 7 -->
+                <div class="right-school-card sticky top-[var(--right-school-cards-top,244px)] md:static md:top-auto z-[17] md:z-auto bg-white rounded-2xl border border-gray-200/80 p-6 shadow-sm hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
+                    data-aos="fade-up" data-aos-delay="100">
                     <div>
-                        <h3 class="font-bold text-brandBlue text-md md:text-base leading-tight mb-2">
-                            Family looking for disciplined Learning
-                        </h3>
-                        <p class="text-gray-500 text-md md:text-base">
-                            Character building alongside academics
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <i class="fas fa-quote-right text-slate-300 text-lg"></i>
+                        </div>
+                        <p class="text-slate-600 text-[15px] italic leading-relaxed mb-5">
+                            "The nConnect app and GPS bus tracking give working parents like us total peace of mind every single school day."
                         </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-[#0c2340] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
+                            A
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-[#0c2340] text-[15px] leading-tight">Amandeep Singh</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">Moga &bull; Parent of Class 4 Student</p>
+                        </div>
                     </div>
                 </div>
-                <div class="flex items-start gap-4 p-2" data-aos="fade-up" data-aos-delay="400">
-                    <div class="flex-shrink-0 mt-1">
-                        <i class="fas fa-check-circle text-brandGreen text-2xl md:text-3xl"></i>
-                    </div>
+
+                <!-- Card 8 -->
+                <div class="right-school-card sticky top-[var(--right-school-cards-top,244px)] md:static md:top-auto z-[18] md:z-auto bg-white rounded-2xl border border-gray-200/80 p-6 shadow-sm hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
+                    data-aos="fade-up" data-aos-delay="200">
                     <div>
-                        <h3 class="font-bold text-brandBlue text-md md:text-base leading-tight mb-2">
-                            Parents who value long-term outcomes
-                        </h3>
-                        <p class="text-gray-500 text-md md:text-base">
-                            Investment is your child's future
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <i class="fas fa-quote-right text-slate-300 text-lg"></i>
+                        </div>
+                        <p class="text-slate-600 text-[15px] italic leading-relaxed mb-5">
+                            "Narayana has transformed my child's learning experience. My child looks forward to school every day, which speaks volumes."
                         </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-[#0c2340] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
+                            S
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-[#0c2340] text-[15px] leading-tight">Shubadip Bhiswas</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">Narayana Parent &bull; Parent of Class 6 Student</p>
+                        </div>
                     </div>
                 </div>
-                <div class="flex items-start gap-4 p-2" data-aos="fade-up" data-aos-delay="400">
-                    <div class="flex-shrink-0 mt-1">
-                        <i class="fas fa-check-circle text-brandGreen text-2xl md:text-3xl"></i>
-                    </div>
+
+                <!-- Card 9 (last card stays in normal flow and scrolls away with header) -->
+                <div class="right-school-card right-school-last-card relative md:static z-[19] md:z-auto bg-white rounded-2xl border border-gray-200/80 p-6 shadow-sm hover:border-blue-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-between h-full"
+                    data-aos="fade-up" data-aos-delay="300">
                     <div>
-                        <h3 class="font-bold text-brandBlue text-md md:text-base leading-tight mb-2">
-                            Parents who value long-term outcomes
-                        </h3>
-                        <p class="text-gray-500 text-md md:text-base">
-                            Investment is your child's future
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <i class="fas fa-quote-right text-slate-300 text-lg"></i>
+                        </div>
+                        <p class="text-slate-600 text-[15px] italic leading-relaxed mb-5">
+                            "Personalized error analysis after every test helped my son turn his weak topics in Mathematics into his strongest subject."
                         </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-[#0c2340] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
+                            V
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-[#0c2340] text-[15px] leading-tight">Vikramjit Malhotra</h3>
+                            <p class="text-xs text-slate-400 mt-0.5">Amritsar (Blue Valley) &bull; Parent of Class 10 Student</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Mobile Section-Scoped Sticky Controls (Book Campus Tour + Next Section Down Arrow) -->
+    <div id="right-school-floating-actions"
+        class="md:hidden fixed inset-0 pointer-events-none z-[997] opacity-0 invisible transition-all duration-200"
+        aria-hidden="true">
+        <button type="button" id="book-campus-tour-btn"
+            onclick="setFeeStructure(3, 'NO')"
+            style="writing-mode: vertical-rl;"
+            class="open-modal-btn pointer-events-auto fixed left-0 top-[54%] -translate-y-1/2 rotate-180 bg-brandBlue hover:bg-brandBlueDark text-white font-medium text-sm tracking-wide px-2 py-3.5 rounded-l-lg shadow-lg border border-l-0 border-white/20 active:scale-95 transition">
+            Book Campus Tour
+        </button>
+
+        <button type="button" id="right-school-next-btn"
+            aria-label="Scroll to next section"
+            class="pointer-events-auto fixed right-3 bottom-[138px] w-11 h-11 rounded-full bg-brandOrange hover:bg-brandOrangeDark text-white shadow-[0_4px_16px_rgba(0,0,0,0.22)] border-2 border-white flex items-center justify-center active:scale-95 transition">
+            <i class="fas fa-arrow-down text-base"></i>
+        </button>
+    </div>
 
     <section id="fee" class="py-12 md:py-16 overflow-visible">
         <div class="max-w-7xl mx-auto px-4">
@@ -3299,6 +3494,186 @@ src="https://www.facebook.com/tr?id=1470786941054379&ev=PageView&noscript=1"
     <script src="main-v3.js?v=20261207" defer></script>
     <script src="modal-headings-v2.js?v=20261205" defer></script>
     <script src="offcanvas-v2.js" defer></script>
+    <script>
+        (function () {
+            const nav = document.querySelector('nav');
+
+            function initMobileStickyStackSection(config) {
+                const section = document.getElementById(config.sectionId);
+                const container = document.getElementById(config.containerId);
+                const headerSpacer = document.getElementById(config.spacerId);
+                const stickyHeader = document.getElementById(config.headerId);
+                const floatingActions = document.getElementById(config.floatingId);
+                const nextBtn = document.getElementById(config.nextBtnId);
+                const nextTarget = document.getElementById(config.nextTargetId);
+                const cards = Array.from(document.querySelectorAll(config.cardSelector));
+                const lastCard = cards.length ? cards[cards.length - 1] : null;
+
+                if (!section || !container || !stickyHeader) return;
+
+                let cachedNavHeight = 60;
+                let cachedHeaderHeight = 0;
+                let cachedHeaderMarginBottom = 24;
+                let cachedCardsTop = 244;
+                const cardsGap = config.cardsGap ?? 4;
+
+                function setHeaderMode(isReleased, releaseTop) {
+                    if (!headerSpacer) return;
+                    if (isReleased) {
+                        headerSpacer.style.height = (cachedHeaderHeight + cachedHeaderMarginBottom) + 'px';
+                        headerSpacer.classList.remove('hidden');
+                        stickyHeader.classList.remove('sticky', '-mx-4', 'mb-6');
+                        stickyHeader.classList.add('absolute', 'left-0', 'right-0');
+                        stickyHeader.style.top = releaseTop + 'px';
+                    } else {
+                        headerSpacer.classList.add('hidden');
+                        headerSpacer.style.height = '';
+                        stickyHeader.classList.remove('absolute', 'left-0', 'right-0');
+                        stickyHeader.classList.add('sticky', '-mx-4', 'mb-6');
+                        stickyHeader.style.top = cachedNavHeight + 'px';
+                    }
+                }
+
+                function syncLayout() {
+                    const isMobile = window.innerWidth < 768;
+                    if (!isMobile) {
+                        if (headerSpacer) {
+                            headerSpacer.classList.add('hidden');
+                            headerSpacer.style.height = '';
+                        }
+                        stickyHeader.classList.remove('absolute', 'left-0', 'right-0');
+                        stickyHeader.classList.add('sticky', '-mx-4', 'mb-6');
+                        stickyHeader.style.top = '';
+                        section.style.removeProperty(config.topCssVar);
+                        if (config.equalizeHeights) {
+                            cards.forEach((card) => {
+                                card.style.minHeight = '';
+                            });
+                        }
+                        if (floatingActions) {
+                            floatingActions.classList.add('opacity-0', 'invisible');
+                            floatingActions.classList.remove('opacity-100');
+                            floatingActions.setAttribute('aria-hidden', 'true');
+                        }
+                        return;
+                    }
+
+                    setHeaderMode(false, 0);
+
+                    cachedNavHeight = nav ? Math.round(nav.getBoundingClientRect().height) : 60;
+                    stickyHeader.style.top = cachedNavHeight + 'px';
+
+                    cachedHeaderHeight = Math.round(stickyHeader.getBoundingClientRect().height);
+                    const computedMb = parseFloat(window.getComputedStyle(stickyHeader).marginBottom);
+                    cachedHeaderMarginBottom = Number.isFinite(computedMb) ? Math.round(computedMb) : 24;
+
+                    cachedCardsTop = cachedNavHeight + cachedHeaderHeight + cardsGap;
+                    section.style.setProperty(config.topCssVar, cachedCardsTop + 'px');
+
+                    if (config.equalizeHeights) {
+                        cards.forEach((card) => {
+                            card.style.minHeight = '';
+                        });
+                        let maxCardHeight = 0;
+                        cards.forEach((card) => {
+                            maxCardHeight = Math.max(maxCardHeight, card.offsetHeight);
+                        });
+                        if (maxCardHeight > 0) {
+                            cards.forEach((card) => {
+                                card.style.minHeight = maxCardHeight + 'px';
+                            });
+                        }
+                    }
+
+                    updateStickyHeaderRelease();
+                    updateFloatingActions();
+                }
+
+                function updateStickyHeaderRelease() {
+                    if (window.innerWidth >= 768 || !lastCard) return;
+
+                    const containerTop = container.getBoundingClientRect().top;
+                    const lastCardInContainer = lastCard.offsetTop;
+                    const lastCardFlowTop = containerTop + lastCardInContainer;
+
+                    if (lastCardFlowTop <= cachedCardsTop) {
+                        const releaseTop = Math.round(lastCardInContainer - cachedHeaderHeight - cardsGap);
+                        setHeaderMode(true, releaseTop);
+                    } else {
+                        setHeaderMode(false, 0);
+                    }
+                }
+
+                function updateFloatingActions() {
+                    if (!floatingActions || window.innerWidth >= 768) return;
+
+                    const navHeight = cachedNavHeight || (nav ? Math.round(nav.getBoundingClientRect().height) : 60);
+                    const rect = section.getBoundingClientRect();
+                    const inSection = rect.top <= navHeight + 140 && rect.bottom >= navHeight + 280;
+
+                    if (inSection) {
+                        floatingActions.classList.remove('opacity-0', 'invisible');
+                        floatingActions.classList.add('opacity-100');
+                        floatingActions.setAttribute('aria-hidden', 'false');
+                    } else {
+                        floatingActions.classList.remove('opacity-100');
+                        floatingActions.classList.add('opacity-0', 'invisible');
+                        floatingActions.setAttribute('aria-hidden', 'true');
+                    }
+                }
+
+                function onScroll() {
+                    updateStickyHeaderRelease();
+                    updateFloatingActions();
+                }
+
+                if (nextBtn && nextTarget) {
+                    nextBtn.addEventListener('click', function () {
+                        const navHeight = nav ? nav.getBoundingClientRect().height : 60;
+                        const targetTop = nextTarget.getBoundingClientRect().top + window.scrollY - navHeight - 8;
+                        window.scrollTo({ top: targetTop, behavior: 'smooth' });
+                    });
+                }
+
+                window.addEventListener('scroll', onScroll, { passive: true });
+                window.addEventListener('resize', syncLayout);
+                window.addEventListener('load', syncLayout);
+                if (document.fonts && document.fonts.ready) {
+                    document.fonts.ready.then(syncLayout);
+                }
+                document.addEventListener('DOMContentLoaded', syncLayout);
+                syncLayout();
+            }
+
+            initMobileStickyStackSection({
+                sectionId: 'growth-reels-section',
+                containerId: 'growth-reels-container',
+                spacerId: 'growth-reels-header-spacer',
+                headerId: 'growth-reels-sticky-header',
+                floatingId: 'growth-reels-floating-actions',
+                nextBtnId: 'growth-reels-next-btn',
+                nextTargetId: 'student-activities',
+                cardSelector: '#growth-reels-grid .growth-reel-card',
+                topCssVar: '--growth-reels-cards-top',
+                equalizeHeights: false,
+                cardsGap: 4
+            });
+
+            initMobileStickyStackSection({
+                sectionId: 'right-school-section',
+                containerId: 'right-school-container',
+                spacerId: 'right-school-header-spacer',
+                headerId: 'right-school-sticky-header',
+                floatingId: 'right-school-floating-actions',
+                nextBtnId: 'right-school-next-btn',
+                nextTargetId: 'fee',
+                cardSelector: '#right-school-cards-grid .right-school-card',
+                topCssVar: '--right-school-cards-top',
+                equalizeHeights: true,
+                cardsGap: 4
+            });
+        })();
+    </script>
 </body>
 
 </html>
