@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function () {
         perPage: 1,
         perMove: 1,
         autoplay: true,
-        interval: 3500,
+        interval: 1000,
         pauseOnHover: true,
         arrows: true,
         pagination: true,
@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', function () {
             closeModal();
         }
     });
-    
+
       // Auto-open admission modal after 10 seconds
     if (modal) {
         setTimeout(openModal, 10000);
