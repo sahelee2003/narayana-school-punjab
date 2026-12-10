@@ -75,6 +75,26 @@
             border-color: #f97316;
             box-shadow: 0 6px 18px rgb(249 115 22 / 18%);
         }
+
+        @keyframes sectionNextPop {
+            0%, 100% {
+                transform: scale(0.92);
+            }
+            50% {
+                transform: scale(1.14);
+            }
+        }
+
+        .next-section-pop-btn {
+            animation: sectionNextPop 1.35s ease-in-out infinite;
+            will-change: transform;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .next-section-pop-btn {
+                animation: none;
+            }
+        }
     </style>
     <!-- Google Tag Manager -->
     <script>
@@ -814,14 +834,14 @@ src="https://www.facebook.com/tr?id=1470786941054379&ev=PageView&noscript=1"
                 </div>
             </div>
             <!-- Reel 8 -->
-            <div class="growth-reel-card py-1 md:py-0"
+            <!-- <div class="growth-reel-card py-1 md:py-0"
                 data-aos="fade-up" data-aos-delay="200">
                 <div class="max-w-[270px] sm:max-w-[300px] md:max-w-none mx-auto w-full overflow-hidden rounded-xl md:rounded-2xl shadow-md border border-gray-200 bg-black">
                     <video class="w-full aspect-[9/16] object-cover block" controls playsinline preload="metadata">
                         <source src="assets/reel/v5.mp4" type="video/mp4" />
                     </video>
                 </div>
-            </div>
+            </div> -->
         </div>
     </div>
 </section>
@@ -839,7 +859,7 @@ src="https://www.facebook.com/tr?id=1470786941054379&ev=PageView&noscript=1"
 
     <button type="button" id="growth-reels-next-btn"
         aria-label="Scroll to next section"
-        class="pointer-events-auto fixed right-3 bottom-[138px] w-11 h-11 rounded-full bg-brandOrange hover:bg-brandOrangeDark text-white shadow-[0_4px_16px_rgba(0,0,0,0.22)] border-2 border-white flex items-center justify-center active:scale-95 transition">
+        class="next-section-pop-btn pointer-events-auto fixed right-3 bottom-[138px] w-11 h-11 rounded-full bg-brandOrange hover:bg-brandOrangeDark text-white border-2 border-white flex items-center justify-center transition-colors">
         <i class="fas fa-arrow-down text-base"></i>
     </button>
 </div>
@@ -856,105 +876,165 @@ src="https://www.facebook.com/tr?id=1470786941054379&ev=PageView&noscript=1"
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="100">
                     <img src="assets/dance.webp" alt="Dance" class="w-full object-cover" loading="lazy" decoding="async"
                         width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Dance
                         </h3>
                         <p class="text-gray-500 text-[15px] font-medium md:text-[15px] leading-relaxed">
                             Students move, express themselves, and find confidence on the floor
                         </p>
-                        <button type="button" onclick="setFeeStructure(3, 'YES')"
-                            class="open-modal-btn inline-block mt-3 text-brandOrange font-semibold text-[15px] underline underline-offset-4 hover:text-brandOrangeDark transition-colors cursor-pointer text-left bg-transparent border-0 p-0">
-                            Apply Now
+                    </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
                         </button>
                     </div>
                 </div>
-                <div class="scroll-mt-24 bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="scroll-mt-24 bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="200">
                     <img src="assets/music.webp" alt="Singing" class="w-full object-cover" loading="lazy"
                         decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Music
                         </h3>
                         <p class="text-gray-500 text-[15px] font-medium md:text-[15px] leading-relaxed">
                             Every child gets a chance to sing, play, and enjoy rhythm
                         </p>
-                        <button type="button" onclick="setFeeStructure(3, 'YES')"
-                            class="open-modal-btn inline-block mt-3 text-brandOrange font-semibold text-[15px] underline underline-offset-4 hover:text-brandOrangeDark transition-colors cursor-pointer text-left bg-transparent border-0 p-0">
-                            Apply Now
+                    </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
                         </button>
                     </div>
                 </div>
-                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="300">
                     <img src="assets/karate.webp" alt="Karate" class="w-full object-cover" loading="lazy"
                         decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Karate
                         </h3>
                         <p class="text-gray-500 text-[15px] font-medium md:text-[15px] leading-relaxed">
                             A discipline-building activity that also keeps children active and focused
                         </p>
-                        <button type="button" onclick="setFeeStructure(3, 'YES')"
-                            class="open-modal-btn inline-block mt-3 text-brandOrange font-semibold text-[15px] underline underline-offset-4 hover:text-brandOrangeDark transition-colors cursor-pointer text-left bg-transparent border-0 p-0">
-                            Apply Now
+                    </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
                         </button>
                     </div>
                 </div>
-                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="100">
                     <img src="assets/theatre.webp" alt="Theatre (StageStars)" class="w-full object-cover" loading="lazy"
                         decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Theatre
                         </h3>
                         <p class="text-gray-500 text-[15px] font-medium md:text-[15px] leading-relaxed">
                             Children step onto the stage, speak up, and grow in confidence
                         </p>
-                        <button type="button" onclick="setFeeStructure(3, 'YES')"
-                            class="open-modal-btn inline-block mt-3 text-brandOrange font-semibold text-[15px] underline underline-offset-4 hover:text-brandOrangeDark transition-colors cursor-pointer text-left bg-transparent border-0 p-0">
-                            Apply Now
+                    </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
                         </button>
                     </div>
                 </div>
-                <div class="scroll-mt-24 bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="scroll-mt-24 bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="200">
                     <img src="assets/robotics.webp" alt="Coding and Robotics" class="w-full object-cover" loading="lazy"
                         decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Coding And Robotics
                         </h3>
                         <p class="text-gray-500 text-[15px] font-medium md:text-[15px] leading-relaxed">
                             Children experiement and solve problems, turning curiosity into real skills
                         </p>
-                        <button type="button" onclick="setFeeStructure(3, 'YES')"
-                            class="open-modal-btn inline-block mt-3 text-brandOrange font-semibold text-[15px] underline underline-offset-4 hover:text-brandOrangeDark transition-colors cursor-pointer text-left bg-transparent border-0 p-0">
-                            Apply Now
+                    </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
                         </button>
                     </div>
                 </div>
-                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="300">
                     <img src="assets/Olympiad.webp" alt="Olympiad preparation" class="w-full object-cover"
                         loading="lazy" decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Olympiad Preparation
                         </h3>
                         <p class="text-gray-500 text-[15px] font-medium md:text-[15px] leading-relaxed">
                             Children get ready for national-level challenges while sharpening their thinking
                         </p>
-                        <button type="button" onclick="setFeeStructure(3, 'YES')"
-                            class="open-modal-btn inline-block mt-3 text-brandOrange font-semibold text-[15px] underline underline-offset-4 hover:text-brandOrangeDark transition-colors cursor-pointer text-left bg-transparent border-0 p-0">
-                            Apply Now
+                    </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
                         </button>
                     </div>
                 </div>
@@ -1236,7 +1316,7 @@ No reviews                        </p>
 
         <button type="button" id="right-school-next-btn"
             aria-label="Scroll to next section"
-            class="pointer-events-auto fixed right-3 bottom-[138px] w-11 h-11 rounded-full bg-brandOrange hover:bg-brandOrangeDark text-white shadow-[0_4px_16px_rgba(0,0,0,0.22)] border-2 border-white flex items-center justify-center active:scale-95 transition">
+            class="next-section-pop-btn pointer-events-auto fixed right-3 bottom-[138px] w-11 h-11 rounded-full bg-brandOrange hover:bg-brandOrangeDark text-white border-2 border-white flex items-center justify-center transition-colors">
             <i class="fas fa-arrow-down text-base"></i>
         </button>
     </div>
@@ -1281,11 +1361,11 @@ No reviews                        </p>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="100">
                     <img src="assets/d-c.jpeg" alt="Digital Classroom" class="w-full object-cover"
                         loading="lazy" decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Digital Classroom
                         </h3>
@@ -1294,12 +1374,26 @@ No reviews                        </p>
                             digital resources
                         </p>
                     </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
+                        </button>
+                    </div>
                 </div>
-                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="200">
                     <img src="assets/lab.webp" alt="Lab & Activity Room" class="w-full object-cover"
                         loading="lazy" decoding="async" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Lab & Activity Room
                         </h3>
@@ -1308,12 +1402,26 @@ No reviews                        </p>
                             hands-on learning
                         </p>
                     </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
+                        </button>
+                    </div>
                 </div>
-                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="300">
                     <img src="assets/hostel.jpeg" alt="Hostel" class="w-full object-cover" loading="lazy"
                         decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Hostel
                         </h3>
@@ -1321,12 +1429,26 @@ No reviews                        </p>
                             Comfortable and secure hostel facilities for students
                         </p>
                     </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
+                        </button>
+                    </div>
                 </div>
-                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="100">
                     <img src="assets/play.webp" alt="Spacious Campus" class="w-full object-cover"
                         loading="lazy" decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Spacious Campus
                         </h3>
@@ -1335,13 +1457,27 @@ No reviews                        </p>
                             centers for holistic development
                         </p>
                     </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
+                        </button>
+                    </div>
                 </div>
                 <div id="school-transport"
-                    class="scroll-mt-24 bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                    class="scroll-mt-24 bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="200">
                     <img src="assets/trans.jpeg" alt="Safe Transport" class="w-full object-cover"
                         loading="lazy" decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Safe Transport
                         </h3>
@@ -1349,12 +1485,26 @@ No reviews                        </p>
                             GPS-tracked buses covering major routes across the city
                         </p>
                     </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
+                        </button>
+                    </div>
                 </div>
-                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col h-full"
                     data-aos="fade-up" data-aos-delay="300">
                     <img src="assets/safe.webp" alt="Safety & Security" class="w-full object-cover" loading="lazy"
                         decoding="async" width="407" height="305" />
-                    <div class="p-4">
+                    <div class="p-4 flex-grow">
                         <h3 class="text-brandBlue font-bold text-[18px] md:text-[22px] mb-2 md:mb-4">
                             Safety & Security
                         </h3>
@@ -1362,6 +1512,20 @@ No reviews                        </p>
                             24/7 CCTV surveillance, trained security personnel, biometric
                             access control
                         </p>
+                    </div>
+                    <div class="flex text-white text-sm font-semibold">
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandOrange hover:bg-brandOrangeDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setDownloadBrochure(3, 'YES')">
+                            <i class="fas fa-download text-white"></i>
+                            <span>Brochure</span>
+                        </button>
+                        <button type="button"
+                            class="open-modal-btn w-1/2 bg-brandBlue hover:bg-brandBlueDark py-3 transition flex items-center justify-center gap-2"
+                            onclick="setFeeStructure(3, 'YES')">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right text-white"></i>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -3499,7 +3663,7 @@ No reviews                        </p>
     <script src="brform-v2.js?v=20261205" defer></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js" defer></script>
-    <script src="main-v5.js" defer></script>
+    <script src="main-v6.js" defer></script>
     <script src="modal-headings-v2.js?v=20261205" defer></script>
     <script src="offcanvas-v2.js" defer></script>
     <script>

@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function () {
     perPage: 1,
     perMove: 1,
     autoplay: true,
-    interval: 2000,
+    interval: 1500,
     pauseOnHover: true,
     arrows: true,
     pagination: true,
